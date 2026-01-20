@@ -1,0 +1,8 @@
+name = "cal-proxy"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+account_id = "7c383e0fc073dce9fc1a6d69a1a66d3c"
+
+routes = [
+  { pattern = "mackenzie-serres.net/cal/*", zone_name = "mackenzie-serres.net" }
+]
